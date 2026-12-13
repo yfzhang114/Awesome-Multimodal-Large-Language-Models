@@ -188,6 +188,7 @@ I'm a final-year Ph.D. student at the State Key Laboratory of Pattern Recognitio
 27. [Janus: Decoupling Visual Encoding for Unified Multimodal Understanding and Generation](https://arxiv.org/abs/2410.13848)(DeepSeek-AI&HKU：针对多模态理解和多模态生成解耦视觉编码)
 28. [Emu3: Next-Token Prediction is All You Need](https://arxiv.org/abs/2409.18869)(BAAI：视觉标记离散化，使用DPO进行对齐)
 29. [VITRON: A Unified Pixel-level Vision LLM for Understanding, Generating, Segmenting, Editing](https://github.com/SkyworkAI/Vitron)(NUS&NTU：离散文本和连续信号的混合指令传递方法，像素级时空视觉-语言对比学习)(Neurips2024)
+30. (ICLR 2026) [Uni-X: Mitigating Modality Conflict with a Two-End-Separated Architecture for Unified Multimodal Models](https://arxiv.org/abs/2509.24365) [[Code]](https://github.com/CURRENTF/Uni-X)（浅层和深层按模态分开，中间层共享，缓解统一理解与生成模型中的图文梯度冲突）
 # Alignment With Human Preference (MLLM)
 1. (CASIA) [MM-RLHF: The Next Step Forward in Multimodal LLM Alignment](https://arxiv.org/abs/2502.10391)(全人工标注数据，新算法， 27个benchmark通过dpo全面提升)
 2. (USTC) [DAMA: Data- and Model-aware Alignment of Multi-modal LLMs)(https://arxiv.org/abs/2502.01943)(动态调整beta参数加速视觉dpo优化)
