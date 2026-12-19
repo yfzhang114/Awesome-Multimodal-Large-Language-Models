@@ -146,6 +146,7 @@ I'm a final-year Ph.D. student at the State Key Laboratory of Pattern Recognitio
 ## Audio/Speech Multimodal Models
 1. (Alibaba DAMO/Tongyi) [Fun-ASR-Nano](https://arxiv.org/abs/2509.12508) [[Code]](https://github.com/FunAudioLLM/Fun-ASR) [[HF]](https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512)(800M端到端语音识别模型，支持低延迟实时转写)
 2. (Alibaba DAMO/Tongyi) [SenseVoice](https://arxiv.org/abs/2407.04051) [[Code]](https://github.com/FunAudioLLM/SenseVoice) [[HF]](https://huggingface.co/FunAudioLLM/SenseVoiceSmall)(多任务语音基础模型，支持ASR、语音情感识别和音频事件检测)
+3. [Rush-Omni-2B](https://shiyao-huang.github.io/rush/) [[Code]](https://github.com/Shiyao-Huang/rush) [[HF]](https://huggingface.co/collections/swmt/rush-6b0ba4b69a8f4ab29e8cf9d5)(100% Apache-2.0 全双工音视文 2B 端侧多模态模型，Apple Silicon MLX 175ms 首音延迟，VoiceBench Core-3 66.24%、OBQA-455 60.88%、VAB-765 47.55%，纯文本与视觉权重零遗忘 PT_diff == 0.0)
 
 
 # BenchMark and Dataset
