@@ -91,6 +91,7 @@ I'm a final-year Ph.D. student at the State Key Laboratory of Pattern Recognitio
 32. (Agentic) [rStar2-Agent: Agentic Reasoning Technical Report](https://zhuanlan.zhihu.com/p/1947981998569260594)(GRPO-RoC:轨迹质量过滤是agentic RL的关键)
 
 33. (Think with videos) [Video-o3: Native Interleaved Clue Seeking for Long Video Multi-Hop Reasoning](https://arxiv.org/abs/2601.23224) [[Code]](https://github.com/MCG-NJU/Video-o3)(原生工具调用交错检查视频线索，并通过 SFT 和轨迹奖励 RL 学习多跳推理)
+34. (Think with images) [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) [[GitHub]](https://github.com/neuroailab/psi-0.6)(通过强化学习自主选择何时利用深度、光流、相机位姿或想象的视图进行空间推理)
 
 # Multimodal Large Language Models
 1. (S-Lab) [From Pixels to Words -- Towards Native Vision-Language Primitives at Scale](https://zhuanlan.zhihu.com/p/1991924525370200332)(原生多模态新突破：390M 数据超越InternVL3)
